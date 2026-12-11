@@ -89,5 +89,3 @@ Note: The EC2 and EC2-other cost that you see above is for a different project I
 
 1. Proceed to [AWS Deployment](deployment/README.md)
 2. Clean up resources after learning
-
-Happy Learning!
